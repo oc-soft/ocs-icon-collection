@@ -1,0 +1,8 @@
+{
+  "lineWidth": 10,
+  "idealLineWidth": 20,
+  "horizontalLength": 20,
+  "verticalLength": 10,
+  "cornerRadius": 2,
+  "__comments": "/* vi: se ts=2 sw=2 et: */"
+}

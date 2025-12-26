@@ -1,0 +1,13 @@
+M $p_w $p_v_m_r
+V $m_w_p_r
+A $r $r 0 0 0 $p_w_m_r $m_w
+H $m_h_p_r
+A $r $r 0 0 0 $m_h $m_w_p_r
+V $p_w_m_r
+A $r $r 0 0 0 $m_h_p_r $p_w
+H $m_w
+V $p_v_m_r
+A $r $r 0 0 0 $m_w_p_r $p_v
+H $p_w_m_r
+A $r $r 0 0 0 $p_w $p_v_m_r
+Z
